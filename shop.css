@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Saira", sans-serif;
+    background-image: url(img/i\ \(2\).webp);
+    background-size: cover;
+
+    background-repeat: no-repeat;
+    max-height: 50px;
+
+}
+
+.logo {
+    font-size: 30px;
+    color: #fff;
+}
+
+.SpaceX {
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    top: 20px;
+    height: 1000px;
+}
+
+
+
+.text {
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+    padding: 350px 120px;
+}
+
+.list {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+    color: #fff;
+    background-color: black;
+    width: 1351px;
+    height: 84px;
+    position: sticky;
+    top: 0px;
+    max-width: 1365px;
+}
+
+
+
+a {
+    color: #fff;
+    text-decoration: none;
+    cursor: pointer;
+
+}
+
+
+
+input {
+    background-color: transparent;
+    border: none;
+    border: 1px solid #fff;
+    border-radius: 10px;
+    padding: 8px;
+}
+
+.ju {
+    background-color: black;
+    color: #fff;
+    font-size: 10px;
+    text-align: center;
+    padding: 10px;
+}
+
+.acont {
+    padding: 20px;
+    text-transform: uppercase;
+
+}
+
+.searsh {
+    padding: 20px;
+    text-transform: uppercase;
+}
+
+.plo {
+    padding: 5px;
+    text-transform: uppercase;
+}
+
+.WOMENS {
+    text-align: center;
+}
+
+.fotbolka {
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    gap: 30px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 1000px 30px;
+    color: black;
+    list-style: none;
+    cursor: pointer;
+}
+

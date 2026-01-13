@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Saira", sans-serif;
+    background-image: url(img/padaet.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+.logo {
+    font-size: 30px;
+    color: #fff;
+}
+
+.SpaceX {
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+}
+
+.UPCOMING {
+    background-color: transparent;
+}
+
+.text {
+    list-style: none;
+    justify-content: center;
+    background-color: transparent;
+    padding: 190px 120px;
+    left: 50%;
+    right: 50%;
+    text-align: center;
+    gap: 30px;
+}
+
+h1 {
+    font-size: 80px;
+}
+
+.list {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+    color: #fff;
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.toy {
+    background-color: transparent;
+    border: none;
+    border-radius: 5px;
+    color: #ffffff;
+    font-size: 20px;
+    cursor: pointer;
+    font-size: 15px;
+    width: 100px;
+    height: 48px;
+    border: 1px solid #fff;
+    
+
+}
+
+input {
+    background-color: transparent;
+    border: none;
+    border: 1px solid #fff;
+    border-radius: 10px;
+    padding: 8px;
+    
+}
+
+.good {
+    width: 400px;
+    height: 48px;
+    padding: 12px;
+    border-radius: 4px;
+    font-size: 16px;
+    text-align: center;
+    color: #fff;
+   
+}
+.pok{
+   padding: 20px;
+}
+.fol{
+    gap: 30px;
+    color: #fff;
+}
